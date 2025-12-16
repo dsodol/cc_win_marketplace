@@ -1,0 +1,8 @@
+{
+  "name": "cc_win",
+  "description": "Native Windows tools for Claude Code. Use these instead of shell commands.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name"
+  }
+}

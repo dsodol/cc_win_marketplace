@@ -1,0 +1,13 @@
+{
+  "name": "cc_win_marketplace",
+  "owner": {
+    "name": "Local"
+  },
+  "plugins": [
+    {
+      "name": "cc_win",
+      "source": "./cc_win_plugin",
+      "description": "Native Windows tools for Claude Code"
+    }
+  ]
+}

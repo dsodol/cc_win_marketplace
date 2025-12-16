@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(copy outbinDebugnet10.0CcWin.exe .)",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(cat:*)",
+      "Bash(./CcWin.exe --version)",
+      "Bash(echo:*)",
+      "Bash(dotnet publish:*)",
+      "Bash(./CcWin.exe)",
+      "Bash(git init:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

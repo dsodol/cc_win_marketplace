@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "cc_win_plugin", "cc_win_plugin", "{8D911446-B737-A1DF-56F7-242DD6954ED7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C7E72C1F-D8B6-95A5-8EEC-922C4DD36625}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CcWin", "cc_win_plugin\src\CcWin.csproj", "{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C7E72C1F-D8B6-95A5-8EEC-922C4DD36625} = {8D911446-B737-A1DF-56F7-242DD6954ED7}
+		{F4F28B4B-F2F1-9AEC-9045-07C28CD1BB5B} = {C7E72C1F-D8B6-95A5-8EEC-922C4DD36625}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CEC95B62-7BE6-49C4-AC40-9474B86642D0}
+	EndGlobalSection
+EndGlobal
